@@ -51,7 +51,7 @@ sphinxcontrib-qthelp<=1.0.3
 sphinxcontrib-serializinghtml<=1.1.5
 sphinx-plotly-directive
 sphinx-copybutton
-docutils<0.18.0
+docutils<0.24.0
 markupsafe
 
 # Development scripts
@@ -59,7 +59,7 @@ jira>=3.5.2
 PyGithub
 
 # pandas API on Spark Code formatter.
-black==26.3.1
+black==26.10.1
 py
 
 # Spark Connect (required)
